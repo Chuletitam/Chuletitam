@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Chuletitam 👋
 
-<!--
-**Chuletitam/Chuletitam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Cybersecurity Learner
 
-Here are some ideas to get you started:
+I'm currently learning cybersecurity from scratch with the goal of working in the field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently studying
+- Linux fundamentals (OverTheWire Bandit)
+- Networking basics (Cisco, NetworkChuck)
+- Security fundamentals (CompTIA Security+ path)
+
+## 🏆 Certifications
+- ✅ Cisco — Introduction to Cybersecurity
+
+## 📁 My repositories
+- 🔓 `cybersecurity-journey` — writeups, notes and labs
+
+## 📈 Progress
+Just getting started — follow along!
